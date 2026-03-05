@@ -11,7 +11,7 @@
     "login": "checkly login"
   },
   "devDependencies": {
-    "@playwright/test": "^1.40.0",
+    "@playwright/test": "^1.58.2",
     "checkly": "^6.4.0",
     "mint": "^4.2.81",
     "typescript": "^5.0.0"
